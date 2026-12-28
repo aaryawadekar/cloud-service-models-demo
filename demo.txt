@@ -6,3 +6,5 @@ It allows users to create, store, edit and manage
 files through an online platform.
 
 The service is accessible through a web browser.
+
+This file was edited directly using GitHub's web interface.
