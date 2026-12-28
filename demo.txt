@@ -1,0 +1,8 @@
+Cloud Computing - SaaS Demonstration
+
+GitHub is an example of Software as a Service (SaaS).
+
+It allows users to create, store, edit and manage
+files through an online platform.
+
+The service is accessible through a web browser.
